@@ -41,7 +41,7 @@
     <string name="dialog_permissions_mic_notifications">\"Səsyazan\"ın səs yazmaq üçün mikrofon izninə və yazma kontrollarını göstərməsi üçün bildiriş izninə ehtiyacı var</string>
     <string name="dialog_permissions_phone_notifications">\"Səsyazan\"ın zəng zamanı bu tətbiqin yazmasını əngəlləmək üçün telefon statusuna erişməsinə və yazma kontrollarını göstərməsi üçün bildiriş icazəsinə ehtiyacı var</string>
     <string name="dialog_permissions_mic_phone_notifications">\"Səsyazan\"ın səs yazmaq üçün mikrofon izninə, zəng zamanı bu tətbiqin yazmasını əngəlləmək üçün telefon statusuna erişməsinə və yazma kontrollarını göstərməsi üçün bildiriş izninə ehtiyacı var</string>
-    <string name="dialog_permissions_location">Səsyazanın, yazılmış qeydləri nizama salmanıza kömək etməsi məqsədilə avtomatik etiketləməsi üçün yerləşmə izninə ehtiyacı var</string>
+    <string name="dialog_permissions_location">Səsyazanın, yazılmış qeydləri düzənləmənizə kömək etməsi məqsədilə avtomatik etiketləməsi üçün yerləşmə izninə ehtiyacı var</string>
     <string name="dialog_permissions_ask">Təkrar soruş</string>
     <string name="dialog_permissions_dismiss">Rədd et</string>
     <string name="snack_permissions_no_permission">Tələb edilən izinlər rədd edildi, səs yazmağa başlamaq üçün Ayarlardan izinləri fəallaşdırın</string>
